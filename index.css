@@ -14,3 +14,10 @@ header {
 main {
   padding: 20px;
 }
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  width: 25px;
+  background-color: blue;
+  padding: 10;
+}
